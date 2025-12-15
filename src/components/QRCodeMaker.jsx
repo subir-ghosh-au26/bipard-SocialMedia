@@ -28,6 +28,8 @@ const QRCodeMaker = () => {
         <QRCode
           id="my-qr-code" 
           value={destinationUrl} 
+          ecLevel="H"
+          quietZone={20}
           
           
           size={500}

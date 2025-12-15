@@ -7,10 +7,7 @@ function App() {
   return (
     <Router>
       <Routes>
-        {/* The Default route creates the QR Code */}
-        <Route path="/" element={<AdminPage />} />
-        
-        {/* The /connect route is what customers see */}
+        <Route path="/" element={<AdminPage />} />      
         <Route path="/connect" element={<LandingPage />} />
       </Routes>
     </Router>
